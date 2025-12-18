@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="c6dd14d8-9e24-4abc-bff4-c7347f822416" name="bruno@DESKTOP-OE00CFF 2025-12-18 11:59:46" runUser="DESKTOP-OE00CFF\bruno" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2025-12-18T11:59:46.4132833-03:00" queuing="2025-12-18T11:59:46.4132840-03:00" start="2025-12-18T11:59:45.2585547-03:00" finish="2025-12-18T11:59:46.4205407-03:00" />
+  <TestSettings name="default" id="6cbef6db-7de5-4e5c-ac28-e1681487441a">
+    <Deployment runDeploymentRoot="bruno_DESKTOP-OE00CFF_2025-12-18_11_59_46" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e434df2c-365d-476b-ac2c-cb3ff6a0c4ca" testId="0eb180cb-2474-24a3-aaae-ca2d1ecf9ee4" testName="Stock.Tests.ProductServiceTests.Update_Throws_WhenNotFound" computerName="DESKTOP-OE00CFF" duration="00:00:00.1086560" startTime="2025-12-18T11:59:46.2255631-03:00" endTime="2025-12-18T11:59:46.2256003-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e434df2c-365d-476b-ac2c-cb3ff6a0c4ca" />
+    <UnitTestResult executionId="4ae42af5-3dda-47cc-a630-2318d8f16360" testId="4c5bed38-42af-4abe-2269-9fa8105a52e2" testName="Stock.Tests.ProductServiceTests.Update_CallsRepository_WhenValid" computerName="DESKTOP-OE00CFF" duration="00:00:00.0206702" startTime="2025-12-18T11:59:46.2456780-03:00" endTime="2025-12-18T11:59:46.2456785-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4ae42af5-3dda-47cc-a630-2318d8f16360" />
+    <UnitTestResult executionId="bde3f9de-5c6b-462d-b394-e2e81ba03ba9" testId="49c69d49-f385-292e-2ab4-6dbb0edc7d46" testName="Stock.Tests.ProductServiceTests.Create_ReturnsId_WhenValid" computerName="DESKTOP-OE00CFF" duration="00:00:00.0092325" startTime="2025-12-18T11:59:46.2549676-03:00" endTime="2025-12-18T11:59:46.2549680-03:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bde3f9de-5c6b-462d-b394-e2e81ba03ba9" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Stock.Tests.ProductServiceTests.Update_CallsRepository_WhenValid" storage="c:\repos\stockmanagerapi\stock.tests\bin\debug\net8.0\stock.tests.dll" id="4c5bed38-42af-4abe-2269-9fa8105a52e2">
+      <Execution id="4ae42af5-3dda-47cc-a630-2318d8f16360" />
+      <TestMethod codeBase="C:\Repos\StockManagerAPI\Stock.Tests\bin\Debug\net8.0\Stock.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Stock.Tests.ProductServiceTests" name="Update_CallsRepository_WhenValid" />
+    </UnitTest>
+    <UnitTest name="Stock.Tests.ProductServiceTests.Create_ReturnsId_WhenValid" storage="c:\repos\stockmanagerapi\stock.tests\bin\debug\net8.0\stock.tests.dll" id="49c69d49-f385-292e-2ab4-6dbb0edc7d46">
+      <Execution id="bde3f9de-5c6b-462d-b394-e2e81ba03ba9" />
+      <TestMethod codeBase="C:\Repos\StockManagerAPI\Stock.Tests\bin\Debug\net8.0\Stock.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Stock.Tests.ProductServiceTests" name="Create_ReturnsId_WhenValid" />
+    </UnitTest>
+    <UnitTest name="Stock.Tests.ProductServiceTests.Update_Throws_WhenNotFound" storage="c:\repos\stockmanagerapi\stock.tests\bin\debug\net8.0\stock.tests.dll" id="0eb180cb-2474-24a3-aaae-ca2d1ecf9ee4">
+      <Execution id="e434df2c-365d-476b-ac2c-cb3ff6a0c4ca" />
+      <TestMethod codeBase="C:\Repos\StockManagerAPI\Stock.Tests\bin\Debug\net8.0\Stock.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="Stock.Tests.ProductServiceTests" name="Update_Throws_WhenNotFound" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="0eb180cb-2474-24a3-aaae-ca2d1ecf9ee4" executionId="e434df2c-365d-476b-ac2c-cb3ff6a0c4ca" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c5bed38-42af-4abe-2269-9fa8105a52e2" executionId="4ae42af5-3dda-47cc-a630-2318d8f16360" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="49c69d49-f385-292e-2ab4-6dbb0edc7d46" executionId="bde3f9de-5c6b-462d-b394-e2e81ba03ba9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="3" executed="3" passed="3" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.3.1+6b60a9e56a (64-bit .NET 8.0.19)&#xD;
+[xUnit.net 00:00:00.12]   Discovering: Stock.Tests&#xD;
+[xUnit.net 00:00:00.18]   Discovered:  Stock.Tests&#xD;
+[xUnit.net 00:00:00.18]   Starting:    Stock.Tests&#xD;
+[xUnit.net 00:00:00.39]   Finished:    Stock.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>
